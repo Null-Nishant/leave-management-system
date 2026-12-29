@@ -14,7 +14,7 @@ A role-based Leave Management System based on the supplied one-page architecture
 
 `employee`, `manager`, `hr`, `payroll`, `auditor`, `technical_admin`
 
-## Architecture modules
+## Architecture Modules
 
 1. User & Access Management
 2. Leave Requests & Balances
@@ -24,7 +24,27 @@ A role-based Leave Management System based on the supplied one-page architecture
 6. Payroll Integration
 7. External Integrations (adapter-ready stubs)
 
-## Run locally
+## 📸 Screenshots
+
+The screenshots below are stored in the repository's `screenshots/` directory.
+
+### Login Page
+
+![Login Page](./screenshots/Login.png)
+
+### Employee Dashboard
+
+![Employee Dashboard](./screenshots/Overview.png)
+
+### Leave Balance
+
+![Leave Balance](./screenshots/leave-Balance.png)
+
+### User Leaves
+
+![User Leaves](./screenshots/User-leaves.png)
+
+## Run Locally
 
 Requirements: Node.js 18+, MongoDB 6+.
 
@@ -50,7 +70,7 @@ npm run dev
 
 Open `http://localhost:5173`.
 
-## Demo accounts
+## Demo Accounts
 
 All seeded accounts use password `Password@123`.
 
@@ -69,19 +89,3 @@ All seeded accounts use password `Password@123`.
 - Payroll export is a CSV-ready batch of approved leave data; it does not calculate salary.
 - Calendar integration is optional. Integration failures do not roll back committed leave decisions.
 - This is a functional starter application, not a certified production HR/payroll system. Add organization-specific policy, legal, privacy, retention, and security reviews before production.
-
-# leave-management-system
-
-## 📸 Project Screenshots
-
-### Login Page
-
-![Login Page](../leave-management-mern//screenshots/Login.png)
-
-### Employee Dashboard
-
-![Dashboard](../leave-management-mern/screenshots/Overview.png)
-
-### Leave Application
-
-![Leave Application](../leave-management-mern//screenshots/leave-Balance.png)
