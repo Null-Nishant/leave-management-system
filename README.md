@@ -76,12 +76,12 @@ All seeded accounts use password `Password@123`.
 
 ### Login Page
 
-![Login Page](../leave-management-mern//screenshots/Login.jpeg)
+![Login Page](../leave-management-mern//screenshots/Login.png)
 
 ### Employee Dashboard
 
-![Dashboard](../leave-management-mern/screenshots/Overview.jpeg)
+![Dashboard](../leave-management-mern/screenshots/Overview.png)
 
 ### Leave Application
 
-![Leave Application](../leave-management-mern//screenshots/leave-Balance.jpeg)
+![Leave Application](../leave-management-mern//screenshots/leave-Balance.png)
